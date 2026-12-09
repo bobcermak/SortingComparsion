@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./pslib-logo.webp" width="86" height="45">
-  <h3 align="center">A project comparing the efficiency of sorting algorithms</h3>
+  <h3 align="center">Projekt pro porovnávání efektivity řadících algoritmů</h3>
 
   Bohuslav Čermák, Vít Dobrovský
   
